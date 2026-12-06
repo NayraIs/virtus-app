@@ -1,0 +1,13 @@
+
+# Secrets: never commit keys, certificates or credentials
+*.p8
+*.p12
+*.pem
+*.cer
+*.mobileprovision
+*.provisionprofile
+.env
+.env.*
+AuthKey_*
+*secret*
+*credential*
